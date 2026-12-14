@@ -1,0 +1,242 @@
+{
+ "docks/split 1/v5": {
+  "all": 0.7934276698785806,
+  "rush_tight": 0.7891040349208126,
+  "rainy": 0.6146153846153846,
+  "rounds": 113
+ },
+ "docks/split 1/v6": {
+  "all": 0.7866722678244514,
+  "rush_tight": 0.7829481224466954,
+  "rainy": 0.610633484162896,
+  "rounds": 209
+ },
+ "docks/split 1/weather_all_reg": {
+  "all": 0.7863673468413528,
+  "rush_tight": 0.7782752252504337,
+  "rainy": 0.5952579185520362,
+  "rounds": 169
+ },
+ "docks/split 1/rain_temp_reg": {
+  "all": 0.7847562183592267,
+  "rush_tight": 0.7824444568806312,
+  "rainy": 0.5894389140271493,
+  "rounds": 85
+ },
+ "docks/split 1/weather_all_strong": {
+  "all": 0.7873584892149866,
+  "rush_tight": 0.7793944820639096,
+  "rainy": 0.596371040723982,
+  "rounds": 148
+ },
+ "docks/split 2/v5": {
+  "all": 0.8694511238521551,
+  "rush_tight": 0.8289562471321763,
+  "rainy": 0.5948372373406821,
+  "rounds": 183
+ },
+ "docks/split 2/v6": {
+  "all": 0.8633316452827249,
+  "rush_tight": 0.825204458959756,
+  "rainy": 0.5833189803651395,
+  "rounds": 257
+ },
+ "docks/split 2/weather_all_reg": {
+  "all": 0.8599609741586602,
+  "rush_tight": 0.8219115225782072,
+  "rainy": 0.5463744402342404,
+  "rounds": 187
+ },
+ "docks/split 2/rain_temp_reg": {
+  "all": 0.8596996214280909,
+  "rush_tight": 0.8175929174876515,
+  "rainy": 0.5454056148811575,
+  "rounds": 130
+ },
+ "docks/split 2/weather_all_strong": {
+  "all": 0.8612790701792284,
+  "rush_tight": 0.8199141677238252,
+  "rainy": 0.5451687909059594,
+  "rounds": 192
+ },
+ "docks/split 3/v5": {
+  "all": 0.8343297818466092,
+  "rush_tight": 0.8310191537237254,
+  "rainy": 0.5776155781528463,
+  "rounds": 126
+ },
+ "docks/split 3/v6": {
+  "all": 0.8269344703990875,
+  "rush_tight": 0.8113989352944405,
+  "rainy": 0.5466899046021596,
+  "rounds": 181
+ },
+ "docks/split 3/weather_all_reg": {
+  "all": 0.8265847710544818,
+  "rush_tight": 0.7894736842105263,
+  "rainy": 0.47556085543558024,
+  "rounds": 124
+ },
+ "docks/split 3/rain_temp_reg": {
+  "all": 0.8255829961305675,
+  "rush_tight": 0.7930135557872784,
+  "rainy": 0.4696771150015725,
+  "rounds": 196
+ },
+ "docks/split 3/weather_all_strong": {
+  "all": 0.8266800318601301,
+  "rush_tight": 0.7898029745897591,
+  "rainy": 0.4826108606772198,
+  "rounds": 237
+ },
+ "docks/split 4/v5": {
+  "all": 0.9294696769582175,
+  "rush_tight": 0.9549288350026357,
+  "rainy": 0.9589766210851345,
+  "rounds": 172
+ },
+ "docks/split 4/v6": {
+  "all": 0.922647730627593,
+  "rush_tight": 0.9453648618118834,
+  "rainy": 0.9644905161005735,
+  "rounds": 220
+ },
+ "docks/split 4/weather_all_reg": {
+  "all": 0.927856798794226,
+  "rush_tight": 0.9522554409217562,
+  "rainy": 0.9611821790913101,
+  "rounds": 76
+ },
+ "docks/split 4/rain_temp_reg": {
+  "all": 0.9271930015382942,
+  "rush_tight": 0.9492431659010467,
+  "rainy": 0.9634980149977944,
+  "rounds": 149
+ },
+ "docks/split 4/weather_all_strong": {
+  "all": 0.9275696505430645,
+  "rush_tight": 0.948603057459146,
+  "rainy": 0.9693427437141596,
+  "rounds": 150
+ },
+ "bikes/split 1/v5": {
+  "all": 0.8143795007172505,
+  "rush_tight": 0.8464858701848684,
+  "rainy": 0.6374117647058823,
+  "rounds": 76
+ },
+ "bikes/split 1/v6": {
+  "all": 0.8077774542260496,
+  "rush_tight": 0.849634877975948,
+  "rainy": 0.636606334841629,
+  "rounds": 169
+ },
+ "bikes/split 1/weather_all_reg": {
+  "all": 0.8075280276684464,
+  "rush_tight": 0.84233243749491,
+  "rainy": 0.6174932126696833,
+  "rounds": 80
+ },
+ "bikes/split 1/rain_temp_reg": {
+  "all": 0.8065911862918028,
+  "rush_tight": 0.8411651328826995,
+  "rainy": 0.6162714932126697,
+  "rounds": 173
+ },
+ "bikes/split 1/weather_all_strong": {
+  "all": 0.8088300581677054,
+  "rush_tight": 0.8405407606482612,
+  "rainy": 0.6191855203619909,
+  "rounds": 150
+ },
+ "bikes/split 2/v5": {
+  "all": 0.8893656353031586,
+  "rush_tight": 0.8748684084601397,
+  "rainy": 0.6211462280399587,
+  "rounds": 100
+ },
+ "bikes/split 2/v6": {
+  "all": 0.880461935639234,
+  "rush_tight": 0.8790075605321084,
+  "rainy": 0.6104030313468826,
+  "rounds": 222
+ },
+ "bikes/split 2/weather_all_reg": {
+  "all": 0.8811914568112842,
+  "rush_tight": 0.8698918556799694,
+  "rainy": 0.5740397864278333,
+  "rounds": 147
+ },
+ "bikes/split 2/rain_temp_reg": {
+  "all": 0.8808571519635098,
+  "rush_tight": 0.8695568953966887,
+  "rainy": 0.5771184981054082,
+  "rounds": 97
+ },
+ "bikes/split 2/weather_all_strong": {
+  "all": 0.8823119446697146,
+  "rush_tight": 0.8690066035027275,
+  "rainy": 0.5747717878057182,
+  "rounds": 185
+ },
+ "bikes/split 3/v5": {
+  "all": 0.8545410518759619,
+  "rush_tight": 0.8727255246015913,
+  "rainy": 0.6247117098228325,
+  "rounds": 124
+ },
+ "bikes/split 3/v6": {
+  "all": 0.8429923693021747,
+  "rush_tight": 0.8580871571761651,
+  "rainy": 0.5959220044029773,
+  "rounds": 223
+ },
+ "bikes/split 3/weather_all_reg": {
+  "all": 0.8481954530481,
+  "rush_tight": 0.8516212773117323,
+  "rainy": 0.5121737079358424,
+  "rounds": 93
+ },
+ "bikes/split 3/rain_temp_reg": {
+  "all": 0.84761958611331,
+  "rush_tight": 0.8539768766675481,
+  "rainy": 0.519734773037006,
+  "rounds": 177
+ },
+ "bikes/split 3/weather_all_strong": {
+  "all": 0.8476712113241129,
+  "rush_tight": 0.8516212773117323,
+  "rainy": 0.5282655414613692,
+  "rounds": 240
+ },
+ "bikes/split 4/v5": {
+  "all": 0.9503382693413304,
+  "rush_tight": 0.9000563945109342,
+  "rainy": 0.9918394353771505,
+  "rounds": 130
+ },
+ "bikes/split 4/v6": {
+  "all": 0.9412794257034977,
+  "rush_tight": 0.8925371263863651,
+  "rainy": 0.9913983237759153,
+  "rounds": 178
+ },
+ "bikes/split 4/weather_all_reg": {
+  "all": 0.9494650154606337,
+  "rush_tight": 0.8931950623472649,
+  "rainy": 0.9869872077635642,
+  "rounds": 85
+ },
+ "bikes/split 4/rain_temp_reg": {
+  "all": 0.9483617943658033,
+  "rush_tight": 0.8977066232220063,
+  "rainy": 0.9780546978385531,
+  "rounds": 142
+ },
+ "bikes/split 4/weather_all_strong": {
+  "all": 0.9507472380626816,
+  "rush_tight": 0.8969546964095495,
+  "rainy": 0.9851124834583149,
+  "rounds": 189
+ }
+}

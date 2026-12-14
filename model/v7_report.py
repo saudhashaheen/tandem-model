@@ -104,8 +104,9 @@ def md(summaries: list[dict]) -> str:
     L = ["# Model v7 test: weather inputs vs v5 and Alex's v6", "",
          "Made by `model/run_v7_weather.py` (scores by `model/v7_report.py`). Same panel (Oct 14 - Dec 1), rows, "
          "10 whole-day splits, weekly forward rounds, LightGBM settings, seeds, early-stopping days, rounding "
-         "toward the count now and MAE as Alex's v6 test. v5, v6 and v7 are fitted side by side on every split. "
-         "Lower is better.", ""]
+         "toward the count now and MAE as Alex's v6 test. v5, v6 and v7 are fitted side by side on every split; v7b (the "
+         "improved v7, chosen on training days only) was scored afterwards on the same rows. Rainy = the ride "
+         "starts in an hour with >= 0.1 mm of rain at the dock (Open-Meteo HRRR). Lower is better.", ""]
     for s in summaries:
         if not s:
             continue

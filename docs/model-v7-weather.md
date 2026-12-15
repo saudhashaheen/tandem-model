@@ -1,5 +1,12 @@
 # Model v7: weather inputs (Open-Meteo) vs v5 and Alex's v6
 
+> **Team summary.** Hey guys, I finished V7, which adds weather to the model. It beats V5, but Alex's V6
+> still wins overall. Weather clearly matters: on rainy hours V7 is about 9% more accurate than V6. The
+> problem is we only have data from mid-Oct to Dec 1, with about 8 rainy days, so there isn't enough rain
+> for it to move the overall score. Also, it only uses the weather up to the moment a ride starts (current
+> and recent conditions), not forecasts for the ride itself, and we haven't tried V6 plus weather yet, which
+> is probably the next thing to test. It's all on the v7-weather branch.
+
 **Verdict: v7 does not beat Alex's v6 overall.** Weather makes the v5 trees better (about 0.5% lower
 error, 8 of 10 splits), and much better when it rains (about 9% lower error than v6 on rainy rows), but
 v6's neighbour / e-bike inputs help more on ordinary dry hours, which are 96% of the rows. Overall v7 is
